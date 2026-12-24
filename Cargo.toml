@@ -1,0 +1,12 @@
+[package]
+name = "mod-extremesoundmuffler"
+version = "4.6.0"
+edition = "2024"
+license = "LGPL-3.0-or-later"
+description = "Extreme Sound Muffler for Horizon (port of LeoBeliik/ExtremeSoundMuffler, LGPL-3.0)."
+
+[dependencies]
+horizon-mod-api = { path = ".horizon/sdk/api/crates/horizon-mod-api" }
+
+[package.metadata.horizon]
+sdk = "ee172b7b26ebc080a62d0914363e5e3c4de68c84"
