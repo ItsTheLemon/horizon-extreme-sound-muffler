@@ -8,7 +8,7 @@ A port of the Fabric mod [Extreme Sound Muffler](https://modrinth.com/mod/extrem
 
 **This is a 1:1 port, not a lookalike.** It is translated from the original mod's own source code, not a new mod inspired by it. The goal is that you get the same mod people play on Fabric: the same features, the same screens and the same settings. Anything that still differs is listed under [Differences from the Fabric mod](#differences-from-the-fabric-mod).
 
-![Recent sounds, ready to muffle](screenshots/screen.jpg)
+![Open the list from your inventory and mute single sounds](screenshots/mute.gif)
 
 ## Download
 
@@ -53,6 +53,9 @@ With this mod you pick single sounds. When something annoys you, open the list o
 ## Screenshots
 
 Taken in game with this port, on Minecraft 26.4.1.
+
+![The sounds you just heard](screenshots/sounds.jpg)
+*The sounds you just heard*
 
 ![The button in the inventory](screenshots/inventory.jpg)
 *The button in the inventory*
